@@ -1,0 +1,6 @@
+scenario,must_check
+Student asks an academic question,A clear student-friendly explanation is returned
+Student requests a study plan,The response uses the subjects and available study hours supplied
+Student searches for S101,Only the matching illustrative demo record is returned
+Student requests an assignment reminder,A draft is produced only when the confirmed deadline is supplied
+Student asks for live attendance or timetable,The assistant does not invent college information
